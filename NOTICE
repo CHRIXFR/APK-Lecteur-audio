@@ -1,0 +1,11 @@
+Lecteur Audio EPUB Android
+Copyright 2026 chjeu
+
+This product includes software developed by the Android Open Source Project
+and Jetpack/AndroidX projects, distributed under the Apache License 2.0.
+
+This product declares dependencies on Readium Kotlin Toolkit, distributed
+under the BSD 3-Clause License.
+
+This product uses Kotlin and Gradle tooling, each governed by their
+respective open source licenses.
